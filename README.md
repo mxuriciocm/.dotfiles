@@ -49,7 +49,7 @@ This repository is the source of truth for the development setup on this Mac. It
 | File | Purpose |
 |------|---------|
 | `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, casks, and editor extensions. |
-| `zsh/mx.zsh-theme` | Custom `{mx}` zsh prompt theme. |
+| `zsh/config.zsh` | Custom zsh prompt and interactive shell additions. |
 
 ## Shell rules
 
