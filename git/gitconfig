@@ -7,8 +7,6 @@
 	editor = cursor --wait
 [pager]
 	branch = false
-[push]
-	autoSetupRemote = true
 [fetch]
 	prune = true
 [merge]
