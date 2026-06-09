@@ -8,7 +8,7 @@ This repository is the source of truth for the development setup on this Mac. It
 2. Restore packages with:
 
    ```bash
-   brew bundle --file ~/.dotfiles/Brewfile
+   brew bundle --file ~/.dotfiles/brew/Brewfile
    ```
 
 3. Keep project code under:
@@ -48,7 +48,7 @@ This repository is the source of truth for the development setup on this Mac. It
 
 | File | Purpose |
 |------|---------|
-| `Brewfile` | Reproducible list of Homebrew taps, formulae, casks, and editor extensions. |
+| `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, casks, and editor extensions. |
 | `zsh/mx.zsh-theme` | Custom `{mx}` zsh prompt theme. |
 
 ## Shell rules
@@ -66,7 +66,7 @@ This repository is the source of truth for the development setup on this Mac. It
 
 ## Maintenance checklist
 
-- [ ] Review `Brewfile` after installing or removing tools.
+- [ ] Review `brew/Brewfile` after installing or removing tools.
 - [ ] Keep unused tools out of the official setup.
 - [ ] Move projects from `~/Documents` to `~/Developer` gradually.
 - [ ] Configure LazyVim only after the base environment stays stable.
@@ -76,10 +76,10 @@ This repository is the source of truth for the development setup on this Mac. It
 
 ```bash
 # Update Brewfile from the current Homebrew state
-brew bundle dump --file ~/.dotfiles/Brewfile --force
+brew bundle dump --file ~/.dotfiles/brew/Brewfile --force
 
 # Install everything listed in the Brewfile
-brew bundle --file ~/.dotfiles/Brewfile
+brew bundle --file ~/.dotfiles/brew/Brewfile
 
 # Validate zsh files
 zsh -n ~/.zprofile
@@ -88,6 +88,5 @@ zsh -n ~/.zshrc
 
 ## Next steps
 
-1. Decide whether to version this `.dotfiles` directory with Git.
-2. Gradually move active projects into `~/Developer`.
-3. Later, add LazyVim configuration under `~/.config/nvim` once Neovim learning starts.
+1. Gradually move active projects into `~/Developer`.
+2. Later, add LazyVim configuration under `~/.config/nvim` once Neovim learning starts.
