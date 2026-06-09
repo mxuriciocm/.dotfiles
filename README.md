@@ -48,7 +48,7 @@ This repository is the source of truth for the development setup on this Mac. It
 
 | File | Purpose |
 |------|---------|
-| `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, casks, and editor extensions. |
+| `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, and casks. Editor extensions are managed by Cursor/VS Code Settings Sync. |
 | `aerospace/aerospace.toml` | AeroSpace window manager configuration. |
 | `borders/bordersrc` | Borders visual window border configuration. |
 | `zsh/config.zsh` | Custom zsh prompt and interactive shell additions. |
