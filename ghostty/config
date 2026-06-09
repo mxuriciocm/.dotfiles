@@ -1,0 +1,51 @@
+# ######################################
+#                                      #
+#           SV TECH - CODE             #
+#                                      #
+# ######################################
+
+# 🚀 [shell]
+shell-integration = zsh
+
+
+# 🖼️ [themes]
+# theme = tokyonight_night
+theme = TokyoNight Night
+# theme = MaterialOcean
+# theme = catppuccin-mocha
+# theme = Kanagawa Dragon
+# theme = rose-pine
+
+
+# # 🖥️ [windows] 
+macos-titlebar-style = hidden
+window-height = 30
+window-width = 120
+window-padding-x = 10
+window-padding-y = 10
+window-padding-balance = true
+confirm-close-surface = false
+window-step-resize = true
+
+
+# 🎨 [background]
+background-opacity = 0.92
+resize-overlay = always
+background-blur-radius = 12
+split-divider-color = #66cccc
+
+
+# 📇 [fonts]
+font-family = "Cascadia Code NF"
+font-feature = -liga
+font-size = 18 
+
+
+# 📌 [mouse and cursor] 
+# cursor-color = #59ffd1
+mouse-scroll-multiplier = 2
+mouse-hide-while-typing = true
+
+
+# 🛠️ [keybinds]
+keybind = global:cmd+g=toggle_quick_terminal
