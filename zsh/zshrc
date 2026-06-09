@@ -1,0 +1,27 @@
+# Oh My Zsh.
+export ZSH="$HOME/.oh-my-zsh"
+
+ZSH_THEME=""
+
+# Plugins.
+plugins=(
+	git
+	z
+	zsh-autosuggestions
+	fast-syntax-highlighting
+)
+
+source $ZSH/oh-my-zsh.sh
+
+# Custom prompt/theme.
+source "$HOME/.dotfiles/zsh/config.zsh"
+
+# Dev tools.
+export EDITOR="cursor --wait"
+export VISUAL="cursor --wait"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && . "/opt/homebrew/opt/nvm/nvm.sh"
+[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && . "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
+
+export PATH="$HOME/.bun/bin:$PATH"

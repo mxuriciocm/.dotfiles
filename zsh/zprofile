@@ -1,0 +1,9 @@
+# Login shell setup.
+
+# Homebrew must be initialized before login-shell PATH additions.
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# JetBrains Toolbox command-line scripts.
+# Disabled because JetBrains Toolbox is not part of the current daily workflow.
+# Re-enable if JetBrains IDE command-line launchers are needed again.
+# export PATH="$PATH:/Users/mauriciochacon/Library/Application Support/JetBrains/Toolbox/scripts"

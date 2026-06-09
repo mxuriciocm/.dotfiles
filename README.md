@@ -50,6 +50,8 @@ This repository is the source of truth for the development setup on this Mac. It
 |------|---------|
 | `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, casks, and editor extensions. |
 | `zsh/config.zsh` | Custom zsh prompt and interactive shell additions. |
+| `zsh/zprofile` | Login shell setup, including Homebrew initialization. |
+| `zsh/zshrc` | Interactive shell setup, including Oh My Zsh, plugins, editor, nvm, and bun. |
 
 ## Shell rules
 
