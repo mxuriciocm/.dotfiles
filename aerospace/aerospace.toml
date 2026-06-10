@@ -150,10 +150,10 @@ on-mode-changed = []
     alt-4 = 'workspace 4'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    shift-1 = 'move-node-to-workspace 1'
-    shift-2 = 'move-node-to-workspace 2'
-    shift-3 = 'move-node-to-workspace 3'
-    shift-4 = 'move-node-to-workspace 4'
+    cmd-1 = 'move-node-to-workspace 1'
+    cmd-2 = 'move-node-to-workspace 2'
+    cmd-3 = 'move-node-to-workspace 3'
+    cmd-4 = 'move-node-to-workspace 4'
 
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
