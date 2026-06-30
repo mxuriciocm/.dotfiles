@@ -32,8 +32,8 @@ brew "gentleman-programming/tap/gentle-ai"
 brew "gentleman-programming/tap/gga"
 
 # Window management
-brew "felixkratz/formulae/borders"
 cask "nikitabobko/tap/aerospace"
+cask "rectangle"
 
 # Apps
 cask "ghostty"
