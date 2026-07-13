@@ -25,7 +25,7 @@ This repository is the source of truth for the development setup on this Mac. It
 |------|----------|
 | Workspace | `~/Developer` is the standard root for code and projects. |
 | Daily editor | Cursor is the primary editor. |
-| Future editor | Neovim is installed; LazyVim will be configured later. |
+| Window management | macOS Spaces with Raycast for navigation. No tiling manager. |
 | Package manager | Homebrew is the system package source of truth. |
 | Node | Node versions are managed with `nvm`. |
 | Java | OpenJDK is installed through Homebrew and linked for macOS discovery. |
@@ -49,7 +49,8 @@ This repository is the source of truth for the development setup on this Mac. It
 | File | Purpose |
 |------|---------|
 | `brew/Brewfile` | Reproducible list of Homebrew taps, formulae, and casks. Editor extensions are managed by Cursor/VS Code Settings Sync. |
-| `aerospace/aerospace.toml` | AeroSpace window manager configuration (disabled for now). |
+| `ghostty/config` | Ghostty terminal emulator configuration. |
+| `git/gitconfig` | Global Git configuration and aliases. |
 | `zsh/config.zsh` | Custom zsh prompt and interactive shell additions. |
 | `zsh/zprofile` | Login shell setup, including Homebrew initialization. |
 | `zsh/zshrc` | Interactive shell setup, including Oh My Zsh, plugins, editor, nvm, and bun. |

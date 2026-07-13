@@ -1,0 +1,16 @@
+# Secrets and keys
+*.key
+*.pem
+*secret*
+*token*
+*.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor temp files
+*.swp
+*.swo
+*~

@@ -1,8 +1,6 @@
 # Taps
 tap "anomalyco/tap"
-tap "felixkratz/formulae"
 tap "gentleman-programming/tap"
-tap "nikitabobko/tap"
 tap "oven-sh/bun"
 tap "productdevbook/tap"
 
@@ -31,11 +29,6 @@ brew "gentleman-programming/tap/engram"
 brew "gentleman-programming/tap/gentle-ai"
 brew "gentleman-programming/tap/gga"
 
-# Window management
-cask "nikitabobko/tap/aerospace"
-cask "rectangle"
-
 # Apps
 cask "ghostty"
 cask "productdevbook/tap/portkiller"
-cask "rectangle"
