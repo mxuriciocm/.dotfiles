@@ -1,9 +1,15 @@
-# Starship prompt config — {mx} prefix, path, git left | node + pkg right
-# Line 1: {mx} ~/path (branch)              vX.Y.Z pkg
+# Starship prompt config
+# Line 1: {mx} ~/path (branch)                   vX.Y.Z pkg
 # Line 2: input
 
-format = "{mx} $directory$git_branch$git_status$line_break"
-right_format = "$nodejs $custom"
+format = "$mx$directory$git_branch$git_status$line_break"
+right_format = "$nodejs $pkg"
+
+[custom.mx]
+command = "echo mx"
+format = "[{$output}](cyan) "
+when = "true"
+shell = "sh"
 
 [directory]
 truncation_length = 3
