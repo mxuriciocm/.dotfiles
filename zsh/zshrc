@@ -6,15 +6,20 @@ ZSH_THEME=""
 # Plugins.
 plugins=(
 	git
-	z
 	zsh-autosuggestions
 	fast-syntax-highlighting
 )
 
 source $ZSH/oh-my-zsh.sh
 
-# Custom prompt/theme.
+# Custom prompt
 source "$HOME/.dotfiles/zsh/config.zsh"
+
+# Aliases
+source "$HOME/.dotfiles/zsh/aliases.zsh"
+
+# zoxide (smarter cd)
+eval "$(zoxide init zsh)"
 
 # Dev tools.
 export EDITOR="cursor --wait"
@@ -33,6 +38,3 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
-
-# Starship prompt (disabled — using native zsh RPROMPT instead)
-# eval "$(starship init zsh)"
