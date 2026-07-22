@@ -1,2 +1,1 @@
-# Prompt prefix: {mx}
-PROMPT=$'%F{cyan}{%F{white}mx%F{cyan}}%f '
+# Starship handles the prompt. See ~/.dotfiles/starship/starship.toml

@@ -1,18 +1,24 @@
-# Starship prompt config — minimal, info on the right
+# Starship prompt config — {mx} prefix, path, git left | node + pkg right
 
-# Left side: directory + git
-format = "$directory$git_branch$git_status"
+format = "{mx} $directory$git_branch$git_status"
+right_format = "$nodejs $custom"
 
-# Right side: node + package manager
-right_format = "$nodejs$custom$package"
+# Custom {mx} prefix
+[custom.mx]
+command = 'echo ""'
+format = '[{mx}](cyan) '
+shell = 'sh'
+when = 'true'
+disabled = false
 
 [directory]
 truncation_length = 3
 truncate_to_repo = false
+format = "[$path]($style)"
 
 [git_branch]
 symbol = ""
-format = " on [$branch](242)"
+format = " [$branch](242)"
 
 [git_status]
 conflicted = "!"
