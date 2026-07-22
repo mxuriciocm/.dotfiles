@@ -1,0 +1,44 @@
+# Starship prompt config — minimal, info on the right
+
+# Left side: directory + git
+format = "$directory$git_branch$git_status"
+
+# Right side: node + package manager
+right_format = "$nodejs$custom$package"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+symbol = ""
+format = " on [$branch](242)"
+
+[git_status]
+conflicted = "!"
+ahead = "⇡"
+behind = "⇣"
+diverged = "⇕"
+up_to_date = ""
+untracked = "?"
+stashed = "$"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "✘"
+style = "242"
+format = '[$all_status$ahead_behind]($style)'
+
+[nodejs]
+format = "[v$version](245) "
+disabled = false
+detect_files = ["package.json", "node_modules"]
+
+[custom.pkg]
+command = "sh -c 'if [ -f pnpm-lock.yaml ]; then echo pnpm; elif [ -f yarn.lock ]; then echo yarn; elif [ -f bun.lockb ] || [ -f bun.lock ]; then echo bun; elif [ -f package-lock.json ]; then echo npm; fi'"
+when = "test -f package.json"
+format = "[$output](245)"
+shell = "sh"
+
+[package]
+disabled = true

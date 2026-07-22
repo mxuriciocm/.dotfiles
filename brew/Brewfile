@@ -10,6 +10,7 @@ brew "git"
 brew "just"
 brew "lazygit"
 brew "mole"
+brew "starship"
 brew "wget"
 
 # Languages and runtimes
