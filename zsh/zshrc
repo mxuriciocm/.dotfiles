@@ -34,5 +34,5 @@ case ":$PATH:" in
 esac
 # pnpm end
 
-# Starship prompt
-eval "$(starship init zsh)"
+# Starship prompt (disabled — using native zsh RPROMPT instead)
+# eval "$(starship init zsh)"
