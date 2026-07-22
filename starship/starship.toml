@@ -1,15 +1,9 @@
 # Starship prompt config — {mx} prefix, path, git left | node + pkg right
+# Line 1: {mx} ~/path (branch)              vX.Y.Z pkg
+# Line 2: input
 
-format = "{mx} $directory$git_branch$git_status"
+format = "{mx} $directory$git_branch$git_status$line_break"
 right_format = "$nodejs $custom"
-
-# Custom {mx} prefix
-[custom.mx]
-command = 'echo ""'
-format = '[{mx}](cyan) '
-shell = 'sh'
-when = 'true'
-disabled = false
 
 [directory]
 truncation_length = 3
@@ -48,3 +42,6 @@ shell = "sh"
 
 [package]
 disabled = true
+
+[line_break]
+disabled = false
